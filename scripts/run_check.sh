@@ -1,4 +1,6 @@
 #!/bin/bash
+cd "$(dirname "$0")/.." || exit 1
+export PATH="/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:$PATH"
 DATA_FILE="${1:-data/enrollments.csv}"
 TODAY=$(date "+%Y-%m-%d")
 TIMESTAMP=$(date "+%Y-%m-%d %H:%M:%S")
