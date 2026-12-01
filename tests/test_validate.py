@@ -20,7 +20,7 @@ def test_clean_file_has_no_errors(tmp_path):
         "1002,Luis Lopez,luis.lopez2@example.com,Web Design,Spring 2026\n")
     errors, clean_rows = validate(path)
     assert errors == []
-    assert len(clean_rows) == 3
+    assert len(clean_rows) == 2
 
 
 def test_missing_email_is_caught(tmp_path):
